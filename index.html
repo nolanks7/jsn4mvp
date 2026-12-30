@@ -38,6 +38,7 @@ h1{font-weight:700;font-stretch:108%;font-size:clamp(38px,5.6vw,70px);line-heigh
 .gl{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:6px 28px;border-top:1px solid #ffffff52;padding-top:14px;font:600 16px/1.4 Archivo,Arial}
 .gl span{display:flex;align-items:center;gap:8px;font-weight:400;font-size:14px;color:#c6d0da}.gl svg{height:25px;width:18px}
 #games{padding:20px 0 40px}#games svg{display:block;width:100%;overflow:visible}
+@keyframes up{from{clip-path:inset(100% -20px 0 -20px)}to{clip-path:inset(-20px -20px -60px -20px)}}@keyframes ac{from{clip-path:inset(-20px 100% -30px -20px)}to{clip-path:inset(-20px -60px -30px -20px)}}#games .in1{animation:up 1.1s cubic-bezier(.2,.7,.2,1)}#games .in2{animation:ac 1.1s cubic-bezier(.2,.7,.2,1)}
 #games text{font-family:Archivo,Arial;fill:#fff}#games .m{fill:#aab7c4}
 </style>
 <header><div class="in mast"><div class="mark">JSN<i>4</i>MVP</div><div class="s">2026 AP Most Valuable Player</div></div>
@@ -49,24 +50,43 @@ h1{font-weight:700;font-stretch:108%;font-size:clamp(38px,5.6vw,70px);line-heigh
 </header>
 
 <style>
-.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.6fr);gap:18px 64px;padding-top:clamp(40px,5vw,64px);padding-bottom:clamp(40px,5vw,64px)}
-.row~.row::before{content:"";grid-column:1/-1;border-top:1px solid var(--rule);margin-top:calc(-1*clamp(40px,5vw,64px));margin-bottom:clamp(18px,3vw,40px)}
-.row p{max-width:66ch}.row figure,.row table{margin-top:32px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.6fr);gap:18px 64px;padding-top:clamp(48px,6vw,84px);padding-bottom:clamp(48px,6vw,84px)}
+.row p{max-width:66ch}.row table{margin-top:32px}
 @media(max-width:820px){.row{grid-template-columns:minmax(0,1fr)}}
-.open{font-size:clamp(21px,2.3vw,26px);line-height:1.45}
-.b{display:grid;grid-template-columns:190px minmax(0,1fr) 58px;gap:16px;align-items:center;font:400 15px/1.3 Archivo,Arial;padding:7px 0}
-.b div{height:16px;position:relative}.b u,.b s{position:absolute;top:0;bottom:0;background:#a9b2bc}.b b{text-align:right;font-weight:600;font-variant-numeric:tabular-nums}
-.b.me{font-weight:700}.b.me u{background:var(--navy)}.b.me s{background:repeating-linear-gradient(135deg,var(--navy) 0 2px,#fff 2px 5px);border:1px solid var(--navy)}
-figcaption{margin-top:12px;max-width:74ch}
-@media(max-width:560px){.b{grid-template-columns:112px minmax(0,1fr) 46px;gap:10px;font-size:14px}}
+.wide{padding-top:clamp(56px,7vw,104px);padding-bottom:clamp(56px,7vw,104px)}
+h2.x{font-size:clamp(33px,4.7vw,58px);line-height:1.04;letter-spacing:-.026em;font-stretch:106%;max-width:17em;text-wrap:balance}
+.lede{font-size:clamp(18px,1.6vw,20px);line-height:1.55;max-width:62ch;margin-top:20px!important}
+.wide table{margin-top:48px}.nb{white-space:nowrap}
+hr{border:0;border-top:1px solid var(--rule);max-width:1112px;margin:0 auto}@media(max-width:1160px){hr{margin:0 24px}}
+figcaption{margin-top:16px;max-width:78ch}
+main button{color:var(--navy);border:2px solid var(--navy);min-height:50px;font-size:17px;margin-top:30px}main button:hover{background:var(--navy);color:#fff}
+.cand{margin-top:44px}
+.c{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 20px;align-items:end;padding:20px 0 22px;border-top:1px solid var(--rule);font-family:Archivo,Arial,sans-serif}
+.c h3{font-size:22px;font-weight:700;line-height:1.2}.c h3 small{font-weight:400;font-size:15px;color:var(--soft);margin-left:10px}
+.c .p{font-size:clamp(34px,4.4vw,52px);font-weight:700;line-height:.95;letter-spacing:-.03em;text-align:right;font-variant-numeric:tabular-nums}
+.c .t{grid-column:1/-1;height:22px;background:#e8ebee}.c .t u{display:block;height:100%;background:#8d99a6}
+.c .d{grid-column:1/-1;font-size:15px;line-height:1.45;color:var(--soft)}
+.c .full{display:none}.on .c .full{display:block;color:var(--ink)}.on .c.me .t u{background:var(--green)}
+.on .hid,.c h3 .nm,.c h3 small{display:none}.on .c h3 .nm,.on .c h3 small{display:inline}
+@media(max-width:560px){.on .c h3 small{display:block;margin:2px 0 0}}
 </style>
 <main>
-<section class="in row"><h2>The case</h2><div class="open"><p>Through 15 games Smith-Njigba has 109 catches for 1,734 yards and 16 touchdowns. No one else has more than 1,434 yards or 11 touchdown catches. He has ten games with at least 100 yards and a touchdown, more than any player has had in a single season.</p></div></section>
-
-<section class="in row"><h2>The record</h2><div>
-<p>Calvin Johnson set the single-season mark of 1,964 yards in 2012. At his current average of 115.6 yards a game, Smith-Njigba would finish with 1,965. He needs 231 yards over games at Carolina on January 3 and at the Rams on January 10. With 266, he would be the first receiver to reach 2,000.</p>
-<figure id="bars"></figure></div></section>
-
+<section class="in wide"><h2 class="x">Four MVP candidates, with the names and positions hidden</h2>
+<p class="lede">Each bar shows how close a candidate’s season is to the NFL record for yards at what he does, whether that is passing, rushing or receiving. A full bar means he is on pace to break it.</p>
+<div class="cand" id="cand"></div>
+<button type="button" id="show" aria-pressed="false">Show the names</button>
+<figcaption>Yards through Week 16, plus each player’s average for two more games, as a share of the single-season record: 5,477 passing, 2,105 rushing and 1,964 receiving. Quarterbacks are judged on more than yards, so their full lines appear with the names.</figcaption></section>
+<hr>
+<style>
+.duo{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:36px 64px;align-items:center;margin-top:40px}@media(max-width:900px){.duo{grid-template-columns:minmax(0,1fr)}}
+#slope svg{display:block;width:100%;overflow:visible}#slope text{font-family:Archivo,Arial,sans-serif;fill:var(--ink);paint-order:stroke;stroke:#fff;stroke-width:5px}#slope .g{fill:var(--soft)}
+.duo p+p{margin-top:1em}
+</style>
+<section class="in wide"><h2 class="x">Calvin Johnson needed 770 routes for the record. <span class="nb">Smith-Njigba</span> is 230 yards short of it after 444.</h2>
+<div class="duo"><div><div id="slope" role="img" aria-label="Line chart of receiving yards against routes run. Smith-Njigba has 1,734 yards on 444 routes. Johnson had 1,964 yards on 770 routes in 2012. At the same rate over 770 routes, Smith-Njigba would pass 3,000 yards."></div></div>
+<div><p>Seattle attempts fewer passes per game than any team in the league. He has gained 3.91 yards for every route he has run. Johnson gained 2.55 in the season that set the record.</p>
+<p>Over as many routes as Johnson ran, that rate comes to about 3,000 yards.</p>
+<p>He needs 231 yards at Carolina and Los Angeles to break the record, and 266 to become the first receiver to reach 2,000.</p></div></div>
 <style>
 table{width:100%;border-collapse:collapse;font-size:16px;line-height:1.4;font-variant-numeric:tabular-nums}
 th{font-weight:600;text-align:right;padding:0 0 10px 14px;vertical-align:bottom;line-height:1.25}th small,td small{display:block;font-weight:400;font-size:14px;color:var(--soft)}
@@ -75,17 +95,28 @@ th:first-child,td:first-child{text-align:left;padding-left:0}
 thead+tbody tr:first-child td{border-top:2px solid var(--ink)}
 .cmp td:nth-child(2){font-weight:700}
 @media(max-width:560px){table{font-size:15px}.cmp th{font-size:14px}}
-</style>
-<section class="in row"><h2>Efficiency</h2><div>
-<p>Seattle attempts fewer passes per game than any team in the league. Smith-Njigba has produced this season on 56 fewer targets than Johnson had in his record year and 43 fewer than Cooper Kupp had in 2021, when Kupp came within 17 yards of the mark.</p>
-<table class="cmp"><thead><tr><th></th><th>Smith-Njigba<small>2026, to date</small></th><th>Johnson<small>2012</small></th><th>Kupp<small>2021</small></th></tr></thead><tbody>
+</style><table class="cmp"><thead><tr><th></th><th>Smith-Njigba<small>2026, to date</small></th><th>Johnson<small>2012</small></th><th>Kupp<small>2021</small></th></tr></thead><tbody>
 <tr><td>Games</td><td>15</td><td>16</td><td>17</td></tr>
 <tr><td>Targets</td><td>148</td><td>204</td><td>191</td></tr>
 <tr><td>Catches</td><td>109</td><td>122</td><td>145</td></tr>
 <tr><td>Yards</td><td>1,734</td><td>1,964</td><td>1,947</td></tr>
 <tr><td>Yards per target</td><td>11.7</td><td>9.6</td><td>10.2</td></tr>
 <tr><td>Touchdown catches</td><td>16</td><td>5</td><td>16</td></tr></tbody></table>
-<figcaption>Yards per target is calculated from season totals. SumerSports puts Smith-Njigba at 3.91 yards per route run on 444 routes. Johnson averaged 2.55 on 770 in 2012.</figcaption></div></section>
+<figcaption>Route data from SumerSports. The dashed line is arithmetic, not a forecast. Yards per target is calculated from season totals.</figcaption></section>
+
+<style>
+.night{background:var(--navy);color:#fff}.night figcaption{color:#b9c4d0}
+.q{margin-top:46px;font-family:Archivo,Arial,sans-serif}.q div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 20px;align-items:end;margin-bottom:26px}
+.q span{font-size:clamp(17px,1.7vw,21px);font-weight:600;line-height:1.25}.q b{font-size:clamp(36px,5vw,62px);line-height:.85;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.q u{grid-column:1/-1;display:block;height:26px;background:#6d8096}.q .hi b{color:#8be04a}.q .hi u{background:var(--green)}
+.pair p{margin:0}.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 64px;margin-top:44px;border-top:1px solid #ffffff4d;padding-top:28px}@media(max-width:760px){.pair{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="night"><div class="in wide"><h2 class="x">When Sam Darnold throws to him, he grades out above both MVP favorites</h2>
+<p class="lede">QBR rates quarterback play from 0 to 100, and 50 is average. Darnold’s number depends on who he is throwing to.</p>
+<div class="q" id="qbr"></div>
+<div class="pair"><p>That is the difference between an average quarterback and an elite one, and it comes down to one receiver. He accounts for 52.5 percent of Seattle’s receiving yards. ESPN’s Bill Barnwell found that no one has ever finished a season at 50.</p>
+<p>It has not been only Darnold, either. Drew Lock started three games this season. He completed 73 percent of his passes, with seven touchdowns and no interceptions.</p></div>
+<figcaption>Darnold’s splits are through Week 14. Purdy and Allen are full-season figures through Week 16, which also count sacks and runs, so treat the comparison as a guide and not an exact ranking.</figcaption></div></section>
 
 <style>
 .ngs td{text-align:left;vertical-align:top;padding:18px 0 18px 28px}.ngs td:first-child{width:150px;padding-left:0;font-size:30px;font-weight:700;line-height:1.05;letter-spacing:-.02em;white-space:nowrap}
@@ -102,32 +133,22 @@ thead+tbody tr:first-child td{border-top:2px solid var(--ink)}
 <tr><td>6 for 7</td><td><b>Against Trent McDuffie on Christmas</b>He gained 105 yards with the Rams’ All-Pro cornerback lined up across from him, and scored the first touchdown McDuffie had allowed in coverage all season.</td></tr>
 </tbody></table>
 <figcaption>Expected points added measures how much each play improves a team’s chance of scoring. Air yards measure how far passes travel toward the end zone, caught or not.</figcaption></div></section>
-
+<hr>
 <style>
-.split{display:flex;height:44px;font:600 15px/44px Archivo,Arial;color:#fff}.split div{padding:0 14px;white-space:nowrap;overflow:hidden}
+.pet td:nth-child(2){font-weight:700}
+.win{margin-top:52px;font-family:Archivo,Arial,sans-serif}.win>div{display:grid;grid-template-columns:150px 52px minmax(0,1fr);gap:16px;align-items:center;border-top:1px solid var(--rule);padding:16px 0;font-size:17px}
+.win b{font-size:30px;line-height:1;letter-spacing:-.02em}.win p{display:flex;flex-wrap:wrap;gap:5px 4px;margin:0;max-width:none}.win svg{width:16px;height:23px}.win .no{font-weight:700}.win .no svg{width:26px;height:37px}
+@media(max-width:560px){.win>div{grid-template-columns:104px 36px minmax(0,1fr);gap:10px;font-size:15px}.win b{font-size:24px}.win svg{width:13px;height:18px}}
+.pull{font:700 clamp(28px,4vw,48px)/1.1 Archivo,Arial,sans-serif;letter-spacing:-.024em;max-width:20em!important;margin-top:64px!important;text-wrap:balance}
 </style>
-<section class="in row"><h2>Value to his team</h2><div>
-<p>More than half of Seattle’s receiving yards belong to one player. Bill Barnwell of ESPN found that no one has finished a season at 50 percent. Through Week 14, Sam Darnold’s QBR was 92.5 when he threw to Smith-Njigba and 50.6 when he threw to anyone else.</p>
-<figure><div class="split"><div style="width:52.5%;background:var(--navy)">Smith-Njigba 52.5%</div><div style="width:47.5%;background:#dfe3e7;color:var(--ink)">All others 47.5%</div></div><figcaption>Share of Seattle’s receiving yards through Week 16.</figcaption></figure>
-<p style="margin-top:32px">Mike Macdonald, his head coach, does not think position should decide it. “It doesn’t say the most impressive quarterback,” he said of the award.</p></div></section>
-
-<style>
-.fld td,.fld th{text-align:left;vertical-align:top;padding:16px 28px 16px 0}.fld th{padding-top:0;padding-bottom:10px}.fld td:first-child{font-weight:700;width:27%}.fld td:nth-child(2){width:36%}
-.fld tr:first-child td{background:#f1f3f5}.fld tr:first-child td:first-child{box-shadow:-14px 0 #f1f3f5}.fld tr:first-child td:last-child{box-shadow:14px 0 #f1f3f5}
-@media(max-width:640px){.fld thead{display:none}.fld tr{display:block;border-top:1px solid var(--rule);padding:16px 0}.fld td,.fld tr:first-child td{display:block;width:auto!important;border:0!important;padding:0 0 6px;background:none;box-shadow:none!important}}
-</style>
-<section class="in row"><h2>The other candidates</h2><div>
-<p>Brock Purdy is the favorite and Josh Allen is next. Both have led their teams to 13 wins. Jahmyr Gibbs is having one of the great seasons by a running back. Each would be a deserving winner in most seasons.</p>
-<table class="fld"><thead><tr><th>Player</th><th>Through Week 16</th><th>Where it stands</th></tr></thead><tbody>
-<tr><td>Jaxon Smith-Njigba<small>Seattle, 10–5</small></td><td>109 catches, 1,734 yards, 16 touchdowns</td><td>On pace for the most receiving yards in NFL history</td></tr>
-<tr><td>Brock Purdy<small>San Francisco, 13–2</small></td><td>3,682 passing yards, 34 total touchdowns, 8 interceptions</td><td>115.1 passer rating, on the team with the NFC’s best record</td></tr>
-<tr><td>Josh Allen<small>Buffalo, 13–2</small></td><td>3,668 passing yards, 39 total touchdowns, 14 interceptions</td><td>96.3 passer rating, with 12 rushing touchdowns</td></tr>
-<tr><td>Jahmyr Gibbs<small>Detroit, 12–3</small></td><td>1,564 rushing yards, 23 total touchdowns</td><td>First with 1,500 rushing yards and 20 rushing touchdowns since LaDainian Tomlinson in 2006</td></tr></tbody></table></div></section>
-
-<section class="in row"><h2>Precedent</h2><div>
-<p>Forty-nine AP winners have been quarterbacks, including the last 13. The award has also gone to running backs, two defensive players and, in 1982, a kicker. It has never gone to a wide receiver.</p>
-<p>The closest was Jerry Rice in 1987. He caught 22 touchdowns in 12 games and finished four first-place votes short of John Elway. The last winner who was not a quarterback was Adrian Peterson, who ran for 2,097 yards in 2012.</p></div></section>
-
+<section class="in wide"><h2 class="x">Voters have looked past quarterbacks before, for a season very much like this one</h2>
+<p class="lede">Adrian Peterson was the last MVP who did not play quarterback. In 2012 he chased an all-time yardage record on a 10-win team that entered the playoffs as a sixth seed.</p>
+<table class="pet cmp"><thead><tr><th></th><th>Smith-Njigba<small>2026, two games left</small></th><th>Peterson<small>2012 MVP</small></th></tr></thead><tbody>
+<tr><td>Team record</td><td>10–5</td><td>10–6</td></tr><tr><td>Yards</td><td>1,734</td><td>2,097</td></tr><tr><td>Record he chased</td><td>1,964</td><td>2,105</td></tr><tr><td>Finish against the record</td><td>On pace to finish 1 ahead</td><td>8 short</td></tr><tr><td>Total touchdowns</td><td>16</td><td>13</td></tr></tbody></table>
+<div class="win" id="win" role="list" aria-label="AP MVP winners by position"></div>
+<figcaption>AP Most Valuable Players from 1957 to 2025, including co-winners. Jerry Rice came closest among receivers, four first-place votes short in 1987 with 22 touchdowns in 12 games.</figcaption>
+<p class="pull">“It doesn’t say the most impressive quarterback.”</p><p class="s" style="margin-top:14px">Mike Macdonald, Seahawks head coach, on the MVP award</p></section>
+<hr>
 <style>.qa h3{font-size:18px;font-weight:700;line-height:1.35;margin:30px 0 6px}.qa h3:first-child{margin-top:0}</style>
 <section class="in row"><h2>Common objections</h2><div class="qa">
 <h3>A quarterback affects every play.</h3><p>He does, and total-value models reflect it. Through Week 14, ESPN credited Purdy with 138.8 expected points added and Smith-Njigba with 98.8. A receiver reaching 71 percent of the favorite’s total, on the team that throws the least, is the exceptional part.</p>
@@ -135,6 +156,7 @@ thead+tbody tr:first-child td{border-top:2px solid var(--ink)}
 <h3>Offensive Player of the Year exists for this.</h3><p>Smith-Njigba won that award in 2025. It recognizes production. The question for MVP is who has meant the most to his team.</p>
 <h3>He gets a 17th game.</h3><p>Johnson set the record in 16, and that should be acknowledged. Smith-Njigba can still match him in 16 with 230 yards at Carolina.</p></div></section>
 </main>
+
 
 <style>
 footer{background:var(--navy);color:#fff;margin-top:24px}
@@ -158,8 +180,9 @@ button{font:600 15px Archivo,Arial;background:none;color:#fff;border:1px solid #
 const games=[['NE',122,1,'W'],['@ARI',155,3,'W'],['@WAS',128,2,'L'],['LAC',76,0,'W'],['SF',102,1,'L'],['@DEN',134,0,'L'],['KC',150,1,'W'],['CHI',118,1,'L'],['ARI',51,0,'W'],['@LV',171,1,'W'],['@SF',138,1,'L'],['DAL',32,0,'W'],['NYG',171,3,'W'],['@PHI',65,1,'W'],['LAR',121,1,'W']];
 const $=i=>document.getElementById(i),G=$('games');
 const ball=(cx,cy,r)=>`<use href="#ball" transform="translate(${cx} ${cy}) rotate(${r}) translate(-10 -14)"/>`;
+let first=1,W=0;
 function draw(){
- const w=G.clientWidth;if(!w)return;let o='';
+ const w=G.clientWidth;if(!w||w===W)return;W=w;let o='';
  if(w>680){ // upright: one line per game, footballs hang from the yardage mark
   const H=330,top=30,base=H-6,y=v=>base-(base-top)*v/180,L=34,step=(w-L)/games.length;
   for(const v of [0,50,100,150])o+=`<line x1="${L}" x2="${w}" y1="${y(v)}" y2="${y(v)}" stroke="#fff" stroke-opacity="${v==100?.75:v?.2:.5}"/><text class="m" x="0" y="${y(v)+5}" font-size="14">${v}</text>`;
@@ -167,7 +190,7 @@ function draw(){
    o+=`<line x1="${x}" x2="${x}" y1="${base}" y2="${y(g[1])}" stroke="${g[2]?'#6cc02b':'#93a1af'}" stroke-width="3"/>`;
    if(g[2])for(let k=0;k<g[2];k++)o+=ball(x,y(g[1])+14+k*29,0);else o+=`<line x1="${x-8}" x2="${x+8}" y1="${y(g[1])}" y2="${y(g[1])}" stroke="#93a1af" stroke-width="3"/>`;
    o+=`<text x="${x}" y="${y(g[1])-9}" text-anchor="middle" font-size="17" font-weight="600">${g[1]}</text><text x="${x}" y="${H+20}" text-anchor="middle" font-size="14">${g[0]}</text><text class="m" x="${x}" y="${H+39}" text-anchor="middle" font-size="13">${g[3]}</text>`});
-  G.innerHTML=`<svg height="${H+44}" viewBox="0 0 ${w} ${H+44}">${o}</svg>`;
+  G.innerHTML=`<svg height="${H+44}" viewBox="0 0 ${w} ${H+44}" class="${first?'in1':''}">${o}</svg>`;
  }else{ // phone: one row per game
   const rh=33,L=74,R=w-40,x=v=>L+(R-L)*v/180,H=games.length*rh;
   o+=`<line x1="${x(100)}" x2="${x(100)}" y1="0" y2="${H}" stroke="#fff" stroke-opacity=".6"/><text class="m" x="${x(100)}" y="${H+17}" text-anchor="middle" font-size="13">100 yards</text>`;
@@ -175,11 +198,25 @@ function draw(){
    o+=`<text x="0" y="${y+5}" font-size="14">${g[0]}</text><text class="m" x="50" y="${y+5}" font-size="13">${g[3]}</text><line x1="${L}" x2="${x(g[1])}" y1="${y}" y2="${y}" stroke="${g[2]?'#6cc02b':'#93a1af'}" stroke-width="3"/>`;
    if(g[2])for(let k=0;k<g[2];k++)o+=ball(x(g[1])-14-k*28,y,90);else o+=`<line x1="${x(g[1])}" x2="${x(g[1])}" y1="${y-7}" y2="${y+7}" stroke="#93a1af" stroke-width="3"/>`;
    o+=`<text x="${x(g[1])+7}" y="${y+5}" font-size="15" font-weight="600">${g[1]}</text>`});
-  G.innerHTML=`<svg height="${H+22}" viewBox="0 0 ${w} ${H+22}">${o}</svg>`;
- }}
+  G.innerHTML=`<svg height="${H+22}" viewBox="0 0 ${w} ${H+22}" class="${first?'in2':''}">${o}</svg>`;
+ }if(first){first=0;W=w}}
 const ro=new ResizeObserver(draw);ro.observe(G);draw();
-const p=v=>v/19.64;
-$('bars').innerHTML=[['Calvin Johnson, 2012',1964],['Cooper Kupp, 2021',1947],['Julio Jones, 2015',1871],['Jerry Rice, 1995',1848],['Antonio Brown, 2015',1834]].map(b=>`<div class="b"><span>${b[0]}</span><div><u style="left:0;width:${p(b[1])}%"></u></div><b>${b[1].toLocaleString('en-US')}</b></div>`).join('')+`<div class="b me"><span>Smith-Njigba, 2026</span><div><u style="left:0;width:${p(1734)}%"></u><s style="left:${p(1734)}%;right:0"></s></div><b>1,734</b></div><figcaption>The five highest receiving totals in NFL history, and Smith-Njigba through 15 games. The striped section is what his current average would add over the last two.</figcaption>`;
-$('srcs').innerHTML=[['theScore: game log, record chase','https://www.thescore.com/nfl/news/3693093/jsn-chasing-megatron-smith-njigba-near-single-season-receiving-record'],['Seahawks.com: Week 16 milestones, pass volume','https://www.seahawks.com/news/remarkable-mvp-best-in-the-world-jaxon-smith-njigba-once-again-shines-in-the-seahawks-week-16-win-over-the-rams'],['ESPN, Bill Barnwell: historical comparison','https://www.espn.com/nfl/story/_/id/50770766/jaxon-smith-njigba-best-wr-season-ever-receiving-record-week-14'],['Yardbarker: receiving leaders','https://www.yardbarker.com/nfl/articles/dallas_cowboys_ceedee_lamb_three_catches_behind_with_two_left/s1_17810_44774118'],['Yardbarker, citing FOX Sports: 52.5% share','https://www.yardbarker.com/nfl/articles/jaxon_smith_njigbas_525_share_of_seahawks_yards_fuels_mvp_case/s1_17810_44767741'],['Field Gulls, citing SumerSports: yards per route','https://www.fieldgulls.com/seattle-seahawks-news/183576/seahawks-news-jaxon-smith-njigba-is-the-real-mvp'],['NFL Next Gen Stats: 2026 receiving','https://nextgenstats.nfl.com/stats/receiving/2026/REG/all'],['Next Gen Stats on X: receiving EPA','https://x.com/NextGenStats/status/2137635596529230230'],['FantasyPros, citing NFL Pro: target and air-yards share','https://fantasypros.com/2026/12/beyond-the-waiver-wire-fantasy-football-moves-to-make-week-17-advice'],['NFL.com: McDuffie matchup','https://www.nfl.com/news/christmas-tripleheader-what-we-learned-from-packers-bears-bills-broncos-rams-seahawks'],['Bandit: separation rank','https://www.bandit.football/nfl/player/?name=jaxon-smith-njigba'],['StatMuse: Johnson and Kupp seasons','https://www.statmuse.com/nfl/ask/most-yards-by-a-wr-in-a-season'],['StatMuse: Smith-Njigba season','https://www.statmuse.com/nfl/ask/jsn-receiving-yards-this-season'],['Pro Football Reference: single-season leaders','https://www.pro-football-reference.com/leaders/rec_yds_single_season.htm'],['A to Z Sports: Purdy and Allen passing','https://atozsports.com/nfl/san-francisco-49ers-news/49ers-brock-purdy-mvp-odds-josh-allen-week-17/'],['Heavy: Purdy and Allen rushing touchdowns','https://heavy.com/sports/nfl/san-francisco-49ers/brock-purdy-mvp-odds-take-major-hit-after-josh-allen-week-16-performance/'],['DetroitLions.com: Gibbs milestone','https://www.detroitlions.com/news/recap-lions-vs-giants-gibbs-williams-stbrown-goff'],['Yahoo Sports: Gibbs touchdowns','https://sports.yahoo.com/nfl/articles/two-more-touchdowns-jahmyr-gibbs-071257488.html'],['bet365 News: Gibbs yards before Week 16','https://news.bet365.com/en-us/article/jahmyr-gibbs-player-props-on-monday-vs-giants-touchdowns-yards-more/2026122818461322447'],['Bleacher Nation: MVPs by position','https://www.bleachernation.com/?p=751897'],['WTOP: every AP MVP','https://wtop.com/nfl/2026/02/ap-nfl-mvps/'],['ESPN: 2025 MVP vote','https://www.espn.com/nfl/story/_/id/47845508/'],['Seattle Sports: Macdonald on the award','https://sports.mynorthwest.com/nfl/seattle-seahawks/seattle-seahawks-coach-backs-jaxon-smith-njigba-mvp-candidacy'],['NBC Sports: voters and ballot deadline','https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/brock-purdys-subpar-day-tightens-mvp-race-with-josh-allen']].map(s=>`<li><a href="${s[1]}">${s[0]}</a></li>`).join('');
+
+/* Candidates: [name, team, percent of record, blind line, full line] */
+$('cand').innerHTML=[['Jaxon Smith-Njigba','Seattle, 10–5',100,'Leads the league in his category by 21 percent','109 catches, 1,734 receiving yards, 16 touchdowns. Leads the league by 300 yards.'],['Jahmyr Gibbs','Detroit, 12–3',84,'Leads the league in his category by 4 percent','1,564 rushing yards, 2,135 yards from scrimmage, 23 total touchdowns.'],['Brock Purdy','San Francisco, 13–2',77,'Does not lead the league in his category','3,682 passing yards, 34 total touchdowns, 8 interceptions, 115.1 passer rating.'],['Josh Allen','Buffalo, 13–2',76,'Does not lead the league in his category','3,668 passing yards, 39 total touchdowns, 14 interceptions, 96.3 passer rating.']].map((c,i)=>`<div class="c ${i?'':'me'}"><h3><span class="hid">Candidate ${'ABCD'[i]}</span><span class="nm">${c[0]}</span><small>${c[1]}</small></h3><div class="p">${c[2]}%</div><div class="t"><u style="width:${c[2]}%"></u></div><div class="d">${c[3]}<span class="full">${c[4]}</span></div></div>`).join('');
+$('show').addEventListener('click',e=>{const on=$('cand').classList.toggle('on');e.currentTarget.textContent=on?'Hide the names':'Show the names';e.currentTarget.setAttribute('aria-pressed',on)});
+$('qbr').innerHTML=[['Darnold throwing to Smith-Njigba',92.5,1],['Brock Purdy',80.6],['Josh Allen',75.3],['Darnold throwing to anyone else',50.6]].map(q=>`<div class="${q[2]?'hi':''}"><span>${q[0]}</span><b>${q[1]}</b><u style="width:${q[1]}%"></u></div>`).join('');
+const fb=(c,l)=>`<svg viewBox="-1 -1 22 30" aria-hidden="true"><path d="M10 0C21.500 6 21.500 22 10 28-1.500 22-1.500 6 10 0Z" fill="${c}" ${l?'stroke="#6cc02b" stroke-width="2" stroke-dasharray="3 2.500"':''}/></svg>`;
+$('win').innerHTML=[['Quarterbacks',49],['Running backs',18],['Defenders',2],['Kickers',1],['Wide receivers',0]].map(w=>`<div role="listitem" class="${w[1]?'':'no'}"><span>${w[0]}</span><b>${w[1]}</b><p>${w[1]?fb('#0b2039').repeat(w[1]):fb('none',1)}</p></div>`).join('');
+const S=$('slope');
+function line(){const w=S.clientWidth;if(!w)return;const sm=w<520,H=sm?330:430,L=44,B=H-34,T=26,R=w-(sm?6:20),x=v=>L+(R-L)*v/800,y=v=>B-(B-T)*v/3200,f=sm?14:16;let o='';
+ for(const v of [0,1000,2000,3000])o+=`<line x1="${L}" x2="${R}" y1="${y(v)}" y2="${y(v)}" stroke="#d5dade"/><text class="g" x="0" y="${y(v)+5}" font-size="13">${v.toLocaleString('en-US')}</text>`;
+ for(const v of [200,400,600,770])o+=`<text class="g" x="${x(v)}" y="${B+22}" font-size="13" text-anchor="middle">${v}</text>`;
+ o+=`<text class="g" x="${L}" y="${B+22}" font-size="13">Routes</text><text class="g" x="0" y="12" font-size="13">Receiving yards</text>`;
+ o+=`<line x1="${x(0)}" y1="${y(0)}" x2="${x(770)}" y2="${y(1964)}" stroke="#8d99a6" stroke-width="4"/><circle cx="${x(770)}" cy="${y(1964)}" r="7" fill="#8d99a6"/><line x1="${x(444)}" y1="${y(1734)}" x2="${x(770)}" y2="${y(3007)}" stroke="#6cc02b" stroke-width="3" stroke-dasharray="3 7" stroke-linecap="round"/><line x1="${x(0)}" y1="${y(0)}" x2="${x(444)}" y2="${y(1734)}" stroke="#6cc02b" stroke-width="7"/><use href="#ball" transform="translate(${x(444)} ${y(1734)}) rotate(50) scale(1.300) translate(-10 -14)"/>`;
+ o+=`<text x="${x(444)-20}" y="${y(1734)-26}" font-size="${f+2}" font-weight="700" text-anchor="end">Smith-Njigba</text><text x="${x(444)-20}" y="${y(1734)-6}" font-size="${f}" text-anchor="end">1,734 yards</text><text x="${x(770)}" y="${y(820)}" font-size="${f+2}" font-weight="700" text-anchor="end">Johnson, 2012</text><text x="${x(770)}" y="${y(820)+20}" font-size="${f}" text-anchor="end">1,964 yards</text><text class="g" x="${x(770)-14}" y="${y(3007)-8}" font-size="${f-1}" text-anchor="end">Same rate, 770 routes</text>`;
+ S.innerHTML=`<svg height="${H}" viewBox="0 0 ${w} ${H}">${o}</svg>`}
+const ro2=new ResizeObserver(line);ro2.observe(S);line();
+$('srcs').innerHTML=[['theScore: game log, record chase','https://www.thescore.com/nfl/news/3693093/jsn-chasing-megatron-smith-njigba-near-single-season-receiving-record'],['Seahawks.com: Week 16 milestones, pass volume','https://www.seahawks.com/news/remarkable-mvp-best-in-the-world-jaxon-smith-njigba-once-again-shines-in-the-seahawks-week-16-win-over-the-rams'],['ESPN, Bill Barnwell: historical comparison','https://www.espn.com/nfl/story/_/id/50770766/jaxon-smith-njigba-best-wr-season-ever-receiving-record-week-14'],['Yardbarker: receiving leaders','https://www.yardbarker.com/nfl/articles/dallas_cowboys_ceedee_lamb_three_catches_behind_with_two_left/s1_17810_44774118'],['Yardbarker, citing FOX Sports: 52.5% share','https://www.yardbarker.com/nfl/articles/jaxon_smith_njigbas_525_share_of_seahawks_yards_fuels_mvp_case/s1_17810_44767741'],['Field Gulls, citing SumerSports: yards per route','https://www.fieldgulls.com/seattle-seahawks-news/183576/seahawks-news-jaxon-smith-njigba-is-the-real-mvp'],['NFL Next Gen Stats: 2026 receiving','https://nextgenstats.nfl.com/stats/receiving/2026/REG/all'],['Next Gen Stats on X: receiving EPA','https://x.com/NextGenStats/status/2137635596529230230'],['FantasyPros, citing NFL Pro: target and air-yards share','https://fantasypros.com/2026/12/beyond-the-waiver-wire-fantasy-football-moves-to-make-week-17-advice'],['NFL.com: McDuffie matchup','https://www.nfl.com/news/christmas-tripleheader-what-we-learned-from-packers-bears-bills-broncos-rams-seahawks'],['Bandit: separation rank','https://www.bandit.football/nfl/player/?name=jaxon-smith-njigba'],['PFF: route efficiency and Johnson','https://www.pff.com/news/nfl-jaxon-smith-njigba-calvin-johnson-receiving-record'],['Covers: Purdy and Allen QBR','https://www.covers.com/industry/allen-closing-in-on-purdy-in-nfl-mvp-odds-smith-njigba-hanging-around-dec-28-2026'],['CBS Sports: league yardage leaders','https://www.cbssports.com/nfl/stats/'],['Pro Football Reference: passing yards record','https://www.pro-football-reference.com/leaders/pass_yds_single_season.htm'],['Sports Illustrated: Peterson’s 2012 season','https://www.si.com/nfl/2012/12/31/adrian-peterson'],['StatMuse: Johnson and Kupp seasons','https://www.statmuse.com/nfl/ask/most-yards-by-a-wr-in-a-season'],['StatMuse: Smith-Njigba season','https://www.statmuse.com/nfl/ask/jsn-receiving-yards-this-season'],['Pro Football Reference: receiving yards record','https://www.pro-football-reference.com/leaders/rec_yds_single_season.htm'],['A to Z Sports: Purdy and Allen passing','https://atozsports.com/nfl/san-francisco-49ers-news/49ers-brock-purdy-mvp-odds-josh-allen-week-17/'],['Heavy: Purdy and Allen rushing touchdowns','https://heavy.com/sports/nfl/san-francisco-49ers/brock-purdy-mvp-odds-take-major-hit-after-josh-allen-week-16-performance/'],['DetroitLions.com: Gibbs milestone','https://www.detroitlions.com/news/recap-lions-vs-giants-gibbs-williams-stbrown-goff'],['Yahoo Sports: Gibbs touchdowns','https://sports.yahoo.com/nfl/articles/two-more-touchdowns-jahmyr-gibbs-071257488.html'],['bet365 News: Gibbs yards before Week 16','https://news.bet365.com/en-us/article/jahmyr-gibbs-player-props-on-monday-vs-giants-touchdowns-yards-more/2026122818461322447'],['Bleacher Nation: MVPs by position','https://www.bleachernation.com/?p=751897'],['WTOP: every AP MVP','https://wtop.com/nfl/2026/02/ap-nfl-mvps/'],['ESPN: 2025 MVP vote','https://www.espn.com/nfl/story/_/id/47845508/'],['Seattle Sports: Macdonald on the award','https://sports.mynorthwest.com/nfl/seattle-seahawks/seattle-seahawks-coach-backs-jaxon-smith-njigba-mvp-candidacy'],['NBC Sports: voters and ballot deadline','https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/brock-purdys-subpar-day-tightens-mvp-race-with-josh-allen']].map(s=>`<li><a href="${s[1]}">${s[0]}</a></li>`).join('');
 $('copy').addEventListener('click',async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText($('brief').textContent);b.textContent='Copied'}catch{b.textContent='Select the text above to copy'}setTimeout(()=>b.textContent='Copy this summary',2500)});
 }</script></body></html>
